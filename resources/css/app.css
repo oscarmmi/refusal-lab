@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme inline {
+    --font-sans:
+        Instrument Sans, ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    background: #f4f5f4;
+}
+
+.conversation-scroll {
+    scrollbar-color: #dce4de transparent;
+    scrollbar-width: thin;
+}
+
+.conversation-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+.conversation-scroll::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: #dce4de;
+}
